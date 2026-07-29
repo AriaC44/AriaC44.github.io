@@ -1,4 +1,4 @@
-.Aqua_Text,H3{
+.Aqua_Text,h1 {
     color:aqua;
 }
 .Orchid_Text {
@@ -20,8 +20,35 @@
     width: 20vw;
     height: 150px;
     padding: 100px
- }
+}
+
+h1 {
+    text-align:center;
+    text-shadow: 
+    1px 1px 1px aqua
+    2px 2px 2px yellow;
     
+    font-size: 200px;
+    
+    font-family: "Edu VIC WA NT Hand"
+}
+
+P {
+    text-align: center;
+     font-size: 100px;
+    font-family: "Edu VIC WA NT Hand";
+}
+
+img {
+    align-self: center;
+}
+  
+    
+ 
+
+
+
+
 
 
 
