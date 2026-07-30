@@ -1,17 +1,17 @@
 .Aqua_Text,h1,h2 {
-    color:aqua;
+    color:rgb(71, 173, 173);
 
 }
 .Orchid_Text {
-    color:pink;
+    color:rgb(151, 106, 113);
 }
     
 .Yellow_Text {
-    Color:Yellow;
+    Color:rgb(218, 218, 14);
 }
 
 .Green_Text { 
-    Color:rgb(0, 252, 0);
+    Color:rgb(51, 170, 51);
  }
 .Section1 {
     background-color: cornflowerblue;
