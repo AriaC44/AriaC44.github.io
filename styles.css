@@ -1,5 +1,6 @@
 .Aqua_Text,h1,h2 {
     color:aqua;
+
 }
 .Orchid_Text {
     color:pink;
@@ -36,6 +37,9 @@ P {
     word-spacing: 3px;
       }
 
+    
+
+
 
 .flexbox-Container {
     display: flex;
@@ -44,11 +48,7 @@ P {
    justify-content:center;
    text-align:center;
 
-.imagealign {
-    justify-content: right;
-    flex-direction: row;
-    text-align: right;
-   }
+
 
    
    
@@ -63,6 +63,7 @@ P {
 .a3 {
     text-align: right;
 }
+
 
 
   
