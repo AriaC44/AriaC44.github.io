@@ -1,4 +1,4 @@
-.Aqua_Text,h1 {
+.Aqua_Text,h1,h2 {
     color:aqua;
 }
 .Orchid_Text {
@@ -24,24 +24,47 @@
 
 h1 {
     text-align:center;
-    text-shadow: 
-    1px 1px 1px aqua
-    2px 2px 2px yellow;
-    
-    font-size: 200px;
-    
-    font-family: "Edu VIC WA NT Hand"
-}
+    font-size: 50px;
+    word-spacing: 3px
+    font-family, "Edu VIC WA NT Hand";
+ }
 
 P {
     text-align: center;
-     font-size: 100px;
+     font-size: 20px;
     font-family: "Edu VIC WA NT Hand";
+    word-spacing: 3px;
+      }
+
+
+.flexbox-Container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+   justify-content:center;
+   text-align:center;
+
+.imagealign {
+    justify-content: right;
+    flex-direction: row;
+    text-align: right;
+   }
+
+   
+   
+
+   }
+
+   .a2{
+
+    text-align: left;
+
+}
+.a3 {
+    text-align: right;
 }
 
-img {
-    align-self: center;
-}
+
   
     
  
